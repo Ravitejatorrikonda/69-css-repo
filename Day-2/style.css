@@ -1,0 +1,40 @@
+.header{
+  border: 2px solid deeppink;
+  display: flex;
+  justify-content: space-between; 
+  background-color: lightcoral;
+  flex-wrap: wrap; 
+  gap: 10px;
+}
+.header>*{
+    background-color: #203040;
+    color: white;
+}
+.child{
+    font-size: 2rem;
+    padding: 2rem;
+}
+i{
+    font-size: 3rem;
+    display: none;
+}
+#check{
+    display: none;
+}
+@media screen and (width <= 600px) {
+    i{
+        display: block;
+    }
+    .child{
+        display: none;
+    }
+    #check:checked~ .child{
+        display: block;
+    }
+    #check{
+        display: none;
+    }
+
+    
+}
+
