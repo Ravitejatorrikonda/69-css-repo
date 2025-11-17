@@ -1,0 +1,35 @@
+
+/* body{
+    display: flex;
+    justify-content: center;
+    height: 600px;
+    align-items: center;
+} */
+.container{
+    width: 200px;
+    height: 200px;
+    background-color: deeppink;
+    transition: all 3s ease;
+    animation-name: x;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+}
+@keyframes x {
+    0%{
+           transform: translate(0px);
+    }
+    25%{
+  transform: translate(500px) rotate(360deg);
+  background-color: skyblue;
+    }
+    50%{
+     transform: translate(500px, 500px) skew(80deg);
+    }
+    75%{
+          transform: translate(0px, 500px);
+    }
+    100%{
+transform: translate(0px);
+    }
+}
